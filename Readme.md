@@ -50,7 +50,7 @@ Tailwind CSS
 
 How to Run the Project
 1. Clone the Repository
-git clone https://github.com/yourusername/BookStore-project-mern.git
+git clone https://github.com/AroobaZamir/BookStore-mern.git
 
 2. Install Dependencies
 
@@ -81,3 +81,4 @@ Notes
 Make sure you have MongoDB running locally or provide your own MongoDB URI in environment variables.
 
 node_modules is excluded using .gitignore
+
